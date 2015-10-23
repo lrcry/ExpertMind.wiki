@@ -1,13 +1,13 @@
 # Events Resource REST API
 ## Contents
 * [Introduction](#introduction)
-* [Event retrieval operations](#event-retrieval-operations)
-  * Get an Event by ID
-  * Get all Events
-  * Search Events
-* [Event modification operations](#event-modification-operations)
-  * Create a new Event
-  * Update an existing Event
+* [Event retrieval operations](#events-retrieval-operations)
+  * [Get an Event by ID](#get-an-event-by-id)
+  * [Get all Events](#get-all-events)
+  * [Search among Events](#search-among-events)
+* [Event modification operations](#events-modification-operations)
+  * [Create a new Event](#create-a-new-event)
+  * [Update an existing Event](#update-an-existing-event)
   
 ## Introduction
 Events are used to keep records of nodes changes i.e. **new node creation, child node addition and votes**.  
